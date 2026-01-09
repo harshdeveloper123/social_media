@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+
+# Public folder (if you don’t want it in repo)
+public/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+
+# Uploads (optional - if you want to gitignore user uploads)
+public/uploads/*
+!public/uploads/.gitkeep
